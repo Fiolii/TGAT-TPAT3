@@ -1,0 +1,929 @@
+{
+ "date": "2026-12-06",
+ "questions": [
+  {
+   "id": "dq-20261206-01",
+   "group": "tpat3",
+   "subject": "TPAT3",
+   "topic": "เชิงตัวเลข",
+   "diff": 3,
+   "q": "ห้องปฏิบัติการมีน้ำเกลือเข้มข้น 20% (โดยมวล) อยู่ 300 กรัม ต้องการผสมกับน้ำเกลือเข้มข้น 35% ให้ได้สารละลายเข้มข้น 26% ต้องเติมน้ำเกลือ 35% ลงไปกี่กรัม",
+   "c": [
+    "120 กรัม",
+    "150 กรัม",
+    "180 กรัม",
+    "200 กรัม",
+    "240 กรัม"
+   ],
+   "a": 3,
+   "exp": "เกลือรวมต้องเท่ากัน: 0.20(300) + 0.35x = 0.26(300 + x)\n60 + 0.35x = 78 + 0.26x → 0.09x = 18 → x = 200 กรัม\nหรือใช้วิธีชั่งน้ำหนัก: ระยะ 26 − 20 = 6 กับ 35 − 26 = 9 → มวล 20% : 35% = 9 : 6 = 3 : 2 → x = 300 × 2/3 = 200 กรัม",
+   "why": [
+    "คิดอัตราส่วนกลับข้าง (6 : 9 = มวล 35% : 20% แต่คูณผิดเป็น 300 × 6/15) จึงได้ 120 กรัม",
+    "คิดว่าต้องเติมให้ได้มวลรวมครึ่งหนึ่งของเดิม โดยไม่ได้ตั้งสมการปริมาณเกลือ",
+    "ใช้ระยะห่าง 26 − 20 = 6 คูณ 30 โดยไม่ได้เทียบกับระยะอีกด้านหนึ่ง",
+    "",
+    "ตั้งสมการโดยลืมว่ามวลสารละลายรวมเพิ่มขึ้นเป็น 300 + x (ใช้ 0.26 × 300 ทั้งสองข้าง) แล้วปัดผล"
+   ],
+   "tip": "ผสมสารละลาย: เกลือก่อนผสม = เกลือหลังผสม หรือใช้วิธีชั่งน้ำหนัก (ระยะห่างกลับด้าน)"
+  },
+  {
+   "id": "dq-20261206-02",
+   "group": "tpat3",
+   "subject": "TPAT3",
+   "topic": "เชิงตัวเลข",
+   "diff": 2,
+   "q": "ร้านค้าตั้งราคาสินค้าสูงกว่าทุน 40% ต่อมาจัดโปรโมชันลดราคาจากราคาที่ตั้งไว้ 25% แล้วขายได้ ร้านค้ากำไรหรือขาดทุนกี่เปอร์เซ็นต์ของทุน",
+   "c": [
+    "ขาดทุน 5% ของทุน",
+    "เท่าทุนพอดี ไม่กำไรไม่ขาดทุน",
+    "กำไร 5% ของทุน",
+    "กำไร 10% ของทุน",
+    "กำไร 15% ของทุน"
+   ],
+   "a": 2,
+   "exp": "ให้ทุน 100 บาท → ราคาตั้ง 140 บาท → ลด 25% เหลือ 140 × 0.75 = 105 บาท\nกำไร 5 บาท = 5% ของทุน",
+   "why": [
+    "คิดว่าลดราคา 25% แล้วต่ำกว่าทุน เพราะคำนวณ 140 × 0.75 ผิดเป็น 95 บาท",
+    "คิดว่าบวก 40% แล้วลด 25% จะหักล้างกันได้พอดี ซึ่งไม่จริงเพราะฐานต่างกัน",
+    "",
+    "คิดส่วนลด 25% จาก 120 บาท (ได้ 30 บาท) แทนที่จะคิดจากราคาตั้ง 140 บาท",
+    "นำ 40% − 25% มาลบกันตรง ๆ ซึ่งใช้ไม่ได้เพราะเปอร์เซ็นต์คิดจากฐานต่างกัน"
+   ],
+   "tip": "เปอร์เซ็นต์ซ้อนกันให้คูณตัวคูณ (1.40 × 0.75) ห้ามบวกลบเปอร์เซ็นต์ตรง ๆ"
+  },
+  {
+   "id": "dq-20261206-03",
+   "group": "tpat3",
+   "subject": "TPAT3",
+   "topic": "เชิงตัวเลข",
+   "diff": 3,
+   "q": "ตัวเลขชุดนี้เรียงตามกฎที่แน่นอน: 3, 20, 6, 17, 12, 14, 24, 11, ... จำนวนที่อยู่ในตำแหน่งถัดไป (ตัวที่ 9) คือข้อใด",
+   "c": [
+    "8",
+    "27",
+    "36",
+    "48",
+    "51"
+   ],
+   "a": 3,
+   "exp": "เป็นลำดับสองชุดสลับกัน\nตำแหน่งคี่: 3, 6, 12, 24 (คูณ 2) → ตัวถัดไป 48\nตำแหน่งคู่: 20, 17, 14, 11 (ลบ 3) → ตัวที่ 10 จะเป็น 8\nตัวที่ 9 อยู่ตำแหน่งคี่ จึงเป็น 48",
+   "why": [
+    "เป็นพจน์ถัดไปของชุดตำแหน่งคู่ (11 − 3) ซึ่งคือตัวที่ 10 ไม่ใช่ตัวที่ 9",
+    "คิดว่าชุดตำแหน่งคี่บวกเพิ่มทีละ 3 (24 + 3) ไม่ได้สังเกตว่าเป็นการคูณ 2",
+    "คิดว่าชุดตำแหน่งคี่เพิ่มทีละ 12 เท่ากับผลต่างครั้งล่าสุด (24 + 12)",
+    "",
+    "มองเป็นลำดับเดียวแล้วพยายามหาผลต่างรวม ได้ค่าที่ไม่ตรงกับกฎของชุดใดเลย"
+   ],
+   "tip": "ลำดับที่ขึ้น-ลงสลับกัน มักเป็นสองลำดับซ้อนกัน ให้แยกตำแหน่งคี่-คู่"
+  },
+  {
+   "id": "dq-20261206-04",
+   "group": "tpat3",
+   "subject": "TPAT3",
+   "topic": "เชิงมิติสัมพันธ์/ภาพ",
+   "diff": 3,
+   "q": "ลูกบาศก์ใหญ่ขนาด 4 × 4 × 4 ประกอบจากลูกบาศก์เล็กขนาด 1 หน่วย ถูกนำไปจุ่มสีโดยทาสีทุกด้านยกเว้นด้านล่างที่วางติดพื้น (ทาสี 5 ด้าน) เมื่อแยกลูกบาศก์เล็กออกจากกัน จะมีลูกบาศก์เล็กที่ไม่ถูกสีเลยกี่ลูก",
+   "c": [
+    "4 ลูก",
+    "8 ลูก",
+    "9 ลูก",
+    "12 ลูก",
+    "16 ลูก"
+   ],
+   "a": 3,
+   "exp": "ลูกที่ไม่มีสีต้องไม่อยู่ชั้นบนสุดและไม่อยู่บนผนังด้านข้างทั้ง 4 ด้าน\nแนวนอน: ตัดแถวขอบออกเหลือ 2 × 2 = 4 ตำแหน่งต่อชั้น\nแนวตั้ง: ตัดเฉพาะชั้นบนสุด (ชั้นล่างไม่ถูกทาสี) เหลือ 3 ชั้น\nรวม 4 × 3 = 12 ลูก",
+   "why": [
+    "ใช้ 2 × 2 × 1 ราวกับตัดออกทั้งชั้นบน ชั้นล่าง และชั้นที่สองผิด",
+    "คิดแบบทาสีครบ 6 ด้าน ได้ (4 − 2)³ = 8 ลืมว่าด้านล่างไม่ได้ทาสี",
+    "คิดว่าแต่ละชั้นเหลือ 3 × 3 ตำแหน่ง (ตัดขอบเพียงด้านเดียว) แล้วนับชั้นเดียว",
+    "",
+    "นับลูกทั้งหมดในชั้นล่างสุด 4 × 4 ทั้งที่ลูกริมขอบชั้นล่างโดนสีผนังด้านข้าง"
+   ],
+   "tip": "ด้านที่ไม่ทาสี = ไม่ต้องตัดชั้นนั้นออก นับมิติละครั้ง"
+  },
+  {
+   "id": "dq-20261206-05",
+   "group": "tpat3",
+   "subject": "TPAT3",
+   "topic": "เชิงมิติสัมพันธ์/ภาพ",
+   "diff": 2,
+   "q": "วางลูกเต๋ามาตรฐาน (ผลบวกหน้าตรงข้ามเท่ากับ 7) บนโต๊ะโดยหน้าบนเป็น 1 และหน้าที่หันไปทางทิศเหนือเป็น 2 จากนั้นกลิ้งลูกเต๋าไปทางทิศเหนือ (พลิกข้ามขอบด้านเหนือ) ติดต่อกัน 3 ครั้ง หน้าบนจะเป็นเลขใด",
+   "c": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "6"
+   ],
+   "a": 1,
+   "exp": "เริ่ม: บน 1 เหนือ 2 ล่าง 6 ใต้ 5\nกลิ้งไปทางเหนือ 1 ครั้ง: หน้าใต้ขึ้นมาอยู่บน → บน 5 เหนือ 1 ล่าง 2 ใต้ 6\nครั้งที่ 2: บน 6 เหนือ 5 ล่าง 1 ใต้ 2\nครั้งที่ 3: บน 2 เหนือ 6 ล่าง 5 ใต้ 1 → หน้าบนเป็น 2",
+   "why": [
+    "คิดว่ากลิ้ง 3 ครั้งจะกลับมาที่เดิม แต่ต้องกลิ้ง 4 ครั้งจึงครบรอบ",
+    "",
+    "หน้า 3 อยู่ทางด้านตะวันออกหรือตะวันตก การกลิ้งไปทางเหนือไม่ทำให้หน้านี้ขึ้นมาอยู่บน",
+    "เป็นหน้าบนหลังกลิ้งเพียงครั้งเดียว ยังไม่ครบ 3 ครั้ง",
+    "เป็นหน้าบนหลังกลิ้ง 2 ครั้ง ยังไม่ครบ 3 ครั้ง"
+   ],
+   "tip": "กลิ้งไปทางทิศใด หน้าฝั่งตรงข้ามทิศนั้นจะขึ้นมาอยู่บน และหน้าที่หมุนวนมีแค่ 4 หน้า"
+  },
+  {
+   "id": "dq-20261206-06",
+   "group": "tpat3",
+   "subject": "TPAT3",
+   "topic": "เชิงมิติสัมพันธ์/ภาพ",
+   "diff": 2,
+   "q": "พับกระดาษสี่เหลี่ยมจัตุรัสครึ่งหนึ่ง 3 ครั้ง (แต่ละครั้งพับให้ซ้อนทับกันพอดีครึ่งหนึ่ง) แล้วเจาะรู 2 รูในตำแหน่งที่ไม่โดนรอยพับหรือขอบกระดาษ เมื่อคลี่กระดาษออกทั้งหมดจะเห็นรูทั้งหมดกี่รู",
+   "c": [
+    "6 รู",
+    "8 รู",
+    "12 รู",
+    "16 รู",
+    "24 รู"
+   ],
+   "a": 3,
+   "exp": "พับครึ่ง 3 ครั้ง ได้กระดาษซ้อน 2³ = 8 ชั้น\nเจาะ 2 รูทะลุทุกชั้น → 2 × 8 = 16 รู",
+   "why": [
+    "คิดว่าแต่ละครั้งที่พับเพิ่มรูเท่ากับจำนวนรูที่เจาะ (2 × 3)",
+    "นับจำนวนชั้น 8 ชั้นแต่ลืมคูณจำนวนรูที่เจาะ 2 รู",
+    "คิดว่าชั้นเพิ่มเป็น 2, 4, 6 แบบบวกทีละ 2 จึงได้ 6 ชั้น × 2 รู",
+    "",
+    "คิดว่าพับ 3 ครั้งได้ 12 ชั้น (นับรอยพับเป็นชั้นเพิ่ม) แล้วคูณ 2"
+   ],
+   "tip": "พับครึ่ง n ครั้ง = 2ⁿ ชั้น ถ้ารูไม่อยู่บนรอยพับ จำนวนรู = รูที่เจาะ × 2ⁿ"
+  },
+  {
+   "id": "dq-20261206-07",
+   "group": "tpat3",
+   "subject": "TPAT3",
+   "topic": "เชิงกลและฟิสิกส์",
+   "diff": 3,
+   "q": "ระบบเฟือง: เฟือง A มี 20 ฟัน หมุน 120 รอบ/นาที ขบกับเฟือง B ที่มี 60 ฟัน เฟือง B ยึดแกนเดียวกับเฟือง C ที่มี 15 ฟัน และเฟือง C ขบกับเฟือง D ที่มี 45 ฟัน เฟือง D หมุนด้วยอัตราเท่าใด และหมุนทิศทางใดเมื่อเทียบกับเฟือง A",
+   "c": [
+    "13.3 รอบ/นาที ทิศเดียวกับเฟือง A",
+    "13.3 รอบ/นาที ทิศตรงข้ามกับเฟือง A",
+    "40 รอบ/นาที ทิศเดียวกับเฟือง A",
+    "40 รอบ/นาที ทิศตรงข้ามกับเฟือง A",
+    "1,080 รอบ/นาที ทิศเดียวกับเฟือง A"
+   ],
+   "a": 0,
+   "exp": "B: 120 × 20/60 = 40 รอบ/นาที (ทิศตรงข้าม A)\nC อยู่แกนเดียวกับ B จึงหมุน 40 รอบ/นาที ทิศเดียวกับ B\nD: 40 × 15/45 = 13.3 รอบ/นาที และกลับทิศอีกครั้ง → ทิศเดียวกับ A (ขบกัน 2 คู่ กลับทิศ 2 ครั้ง)",
+   "why": [
+    "",
+    "อัตราถูก แต่ลืมว่าการขบกันสองครั้งทำให้กลับทิศสองครั้ง จึงกลับมาทิศเดิม",
+    "หยุดคิดที่เฟือง B/C ซึ่งหมุน 40 รอบ/นาที ยังไม่ได้ทดผ่านคู่ C–D",
+    "หยุดที่เฟือง B/C และคิดทิศเฉพาะการขบครั้งแรก",
+    "คูณอัตราทดกลับด้าน (120 × 60/20 × 45/15) ทำให้เฟืองใหญ่หมุนเร็วกว่าเฟืองเล็ก"
+   ],
+   "tip": "รอบ × จำนวนฟัน คงที่สำหรับเฟืองที่ขบกัน ส่วนเฟืองแกนเดียวกันมีรอบเท่ากัน"
+  },
+  {
+   "id": "dq-20261206-08",
+   "group": "tpat3",
+   "subject": "TPAT3",
+   "topic": "เชิงกลและฟิสิกส์",
+   "diff": 2,
+   "q": "ขว้างลูกบอลออกไปในแนวระดับจากดาดฟ้าอาคารสูง 45 เมตร ด้วยอัตราเร็ว 8 m/s ลูกบอลตกถึงพื้นห่างจากฐานอาคารในแนวระดับกี่เมตร (g = 10 m/s², ไม่คิดแรงต้านอากาศ)",
+   "c": [
+    "12 เมตร",
+    "18 เมตร",
+    "24 เมตร",
+    "30 เมตร",
+    "36 เมตร"
+   ],
+   "a": 2,
+   "exp": "แนวดิ่ง: 45 = ½(10)t² → t² = 9 → t = 3 s\nแนวระดับ: ความเร็วคงที่ 8 m/s → ระยะ = 8 × 3 = 24 m",
+   "why": [
+    "ใช้เวลาตก 1.5 s (หาร 45 ด้วย 30 ผิด) แล้วคูณ 8",
+    "คิดว่าเวลาตก = √45 ÷ ... ได้ประมาณ 2.25 s จากการลืมตัวคูณ ½",
+    "",
+    "ใช้ความเร็วที่ตกถึงพื้นในแนวดิ่ง 30 m/s มาคูณกับเวลา 1 s",
+    "ใช้เวลาตก 4.5 s จากการหาร 45 ด้วย 10 โดยไม่ถอดรากที่สอง"
+   ],
+   "tip": "การเคลื่อนที่แนวดิ่งกับแนวระดับแยกกันคิด เชื่อมด้วยเวลาเดียวกัน"
+  },
+  {
+   "id": "dq-20261206-09",
+   "group": "tpat3",
+   "subject": "TPAT3",
+   "topic": "เชิงกลและฟิสิกส์",
+   "diff": 2,
+   "q": "กล่องมวล 60 kg วางบนพื้นเอียงลื่น (ไม่มีแรงเสียดทาน) ทำมุม 30° กับแนวระดับ ใช้เชือกขนานกับพื้นเอียงดึงกล่องไว้ให้อยู่นิ่ง แรงตึงเชือกมีขนาดกี่นิวตัน (g = 10 m/s²)",
+   "c": [
+    "150 N",
+    "260 N",
+    "300 N",
+    "520 N",
+    "600 N"
+   ],
+   "a": 2,
+   "exp": "แรงที่ทำให้กล่องไถลลงตามพื้นเอียง = mg sin 30° = 600 × 0.5 = 300 N\nเชือกขนานพื้นเอียงต้องดึงด้วยแรงเท่ากันจึงสมดุล → T = 300 N",
+   "why": [
+    "คูณ sin 30° สองครั้ง (คิดว่าเชือกรับแรงเพียงครึ่งเดียว)",
+    "ใช้ mg cos 30° ≈ 520 N แล้วหารครึ่งผิดขั้น",
+    "",
+    "ใช้ mg cos 30° ซึ่งเป็นองค์ประกอบที่ตั้งฉากกับพื้นเอียง (สมดุลกับแรงปฏิกิริยา)",
+    "คิดว่าแรงตึงเท่ากับน้ำหนักทั้งหมดของกล่อง"
+   ],
+   "tip": "แรงตามพื้นเอียง = mg sin θ, แรงตั้งฉากพื้นเอียง = mg cos θ"
+  },
+  {
+   "id": "dq-20261206-10",
+   "group": "tpat3",
+   "subject": "TPAT3",
+   "topic": "การคิดวิทย์-เทค-วิศวะ",
+   "diff": 3,
+   "q": "ทีมออกแบบสะพานจำลองต้องเลือกแบบที่ (1) รับน้ำหนักได้อย่างน้อย 4.5 kg (2) มวลตัวสะพานไม่เกิน 100 g และ (3) มีอัตราส่วน \"น้ำหนักที่รับได้ ÷ มวลสะพาน\" สูงที่สุดในบรรดาแบบที่ผ่านข้อ 1–2 ผลทดสอบเป็นดังนี้\nแบบ P: มวล 120 g รับได้ 6.0 kg\nแบบ Q: มวล 90 g รับได้ 4.8 kg\nแบบ R: มวล 150 g รับได้ 7.2 kg\nแบบ S: มวล 80 g รับได้ 3.6 kg\nแบบ T: มวล 110 g รับได้ 6.2 kg\nทีมควรเลือกแบบใด",
+   "c": [
+    "แบบ P เพราะรับน้ำหนักได้ดีและอัตราส่วนสูงเป็นอันดับต้น ๆ",
+    "แบบ Q เพราะผ่านเงื่อนไขทั้งสองข้อและอัตราส่วนสูงสุดในกลุ่มนั้น",
+    "แบบ R เพราะรับน้ำหนักได้มากที่สุดในบรรดาทุกแบบที่ทดสอบ",
+    "แบบ S เพราะเบาที่สุดจึงประหยัดวัสดุมากที่สุดในการสร้าง",
+    "แบบ T เพราะมีอัตราส่วนน้ำหนักที่รับได้ต่อมวลสูงสุดในทุกแบบ"
+   ],
+   "a": 1,
+   "exp": "อัตราส่วน (kg ต่อ kg): P = 6.0/0.12 = 50, Q = 4.8/0.09 ≈ 53.3, R = 48, S = 45, T ≈ 56.4\nกรองเงื่อนไข: มวล ≤ 100 g เหลือ Q, S; รับได้ ≥ 4.5 kg ตัด S (3.6 kg) → เหลือ Q เพียงแบบเดียว จึงเลือก Q",
+   "why": [
+    "แบบ P มวล 120 g เกินเกณฑ์ 100 g จึงตกเงื่อนไขข้อ 2",
+    "",
+    "แบบ R หนัก 150 g เกินเกณฑ์ และอัตราส่วนก็ต่ำกว่า Q",
+    "แบบ S รับน้ำหนักได้เพียง 3.6 kg ไม่ถึงเกณฑ์ 4.5 kg",
+    "แบบ T อัตราส่วนสูงสุดจริง แต่หนัก 110 g เกินข้อกำหนดมวล จึงใช้ไม่ได้"
+   ],
+   "tip": "งานออกแบบ: กรองด้วยข้อจำกัด (constraints) ก่อน แล้วจึงเลือกตามเกณฑ์ที่ต้องการให้ดีที่สุด"
+  },
+  {
+   "id": "dq-20261206-11",
+   "group": "tpat3",
+   "subject": "TPAT3",
+   "topic": "การคิดวิทย์-เทค-วิศวะ",
+   "diff": 2,
+   "q": "นักเรียนต้องการทดสอบว่า \"อุณหภูมิของน้ำมีผลต่อเวลาที่น้ำตาลก้อนละลายหมด\" โดยใช้น้ำ 4 แก้วที่อุณหภูมิ 20, 40, 60 และ 80 °C ข้อใดเป็นตัวแปรที่ต้องควบคุมให้เหมือนกันทุกแก้ว",
+   "c": [
+    "อุณหภูมิเริ่มต้นของน้ำในแต่ละแก้ว",
+    "เวลาที่น้ำตาลก้อนใช้ในการละลายจนหมด",
+    "ปริมาตรน้ำและชนิด/ขนาดของน้ำตาลก้อน",
+    "จำนวนครั้งที่แต่ละแก้วละลายได้เร็วกว่าแก้วอื่น",
+    "ลำดับที่นักเรียนเลือกทดลองแก้วแต่ละใบ"
+   ],
+   "a": 2,
+   "exp": "ตัวแปรต้น = อุณหภูมิน้ำ, ตัวแปรตาม = เวลาที่ละลายหมด\nตัวแปรควบคุมคือสิ่งอื่นที่อาจมีผลต่อเวลาละลาย เช่น ปริมาตรน้ำ ชนิดและขนาดน้ำตาล การคน",
+   "why": [
+    "อุณหภูมิน้ำคือตัวแปรต้นที่ตั้งใจให้แตกต่างกัน",
+    "เวลาที่ละลายหมดคือตัวแปรตามที่ต้องวัด",
+    "",
+    "เป็นผลการทดลองที่ได้หลังวัด ไม่ใช่ตัวแปรที่ต้องควบคุม",
+    "ลำดับการทดลองโดยทั่วไปไม่ส่งผลต่อเวลาละลาย จึงไม่ใช่ตัวแปรหลักที่ต้องควบคุม"
+   ],
+   "tip": "ต้น = สิ่งที่เราเปลี่ยน, ตาม = สิ่งที่เราวัด, ควบคุม = สิ่งอื่นที่อาจรบกวนผล"
+  },
+  {
+   "id": "dq-20261206-12",
+   "group": "tpat3",
+   "subject": "TPAT3",
+   "topic": "การคิดวิทย์-เทค-วิศวะ",
+   "diff": 3,
+   "q": "กลุ่มหนึ่งทดลองปลูกผักบุ้ง 2 กระบะ กระบะ A ใส่ปุ๋ยสูตรใหม่ วางไว้ริมหน้าต่างที่ได้แดดเช้า กระบะ B ไม่ใส่ปุ๋ย วางไว้มุมห้องที่ค่อนข้างมืด หลัง 2 สัปดาห์ ต้นในกระบะ A สูงกว่าเฉลี่ย 6 cm กลุ่มสรุปว่า \"ปุ๋ยสูตรใหม่ทำให้ผักบุ้งโตเร็วขึ้น\" ข้อใดวิจารณ์ข้อสรุปนี้ได้เหมาะสมที่สุด",
+   "c": [
+    "ข้อสรุปถูกต้อง เพราะความต่าง 6 cm มากพอที่จะยืนยันผลของปุ๋ยได้",
+    "ข้อสรุปยังเชื่อไม่ได้ เพราะแสงต่างกันด้วย จึงแยกผลของปุ๋ยออกมาไม่ได้",
+    "ข้อสรุปถูกต้อง เพราะกระบะที่ใส่ปุ๋ยโตกว่ากระบะที่ไม่ใส่ปุ๋ยจริง",
+    "ข้อสรุปผิด เพราะผักบุ้งเป็นพืชน้ำ จึงไม่ตอบสนองต่อปุ๋ยใด ๆ",
+    "ข้อสรุปยังเชื่อไม่ได้ เพราะควรวัดน้ำหนักแห้งแทนความสูงเท่านั้น"
+   ],
+   "a": 1,
+   "exp": "การทดลองมีตัวแปรสองตัวเปลี่ยนพร้อมกัน (ปุ๋ยและแสง) ความสูงที่ต่างกันอาจมาจากแสงก็ได้ ต้องวางทั้งสองกระบะในสภาพแสงเดียวกันแล้วเปลี่ยนเฉพาะปุ๋ย",
+   "why": [
+    "ขนาดความต่างไม่ได้ช่วยแก้ปัญหาตัวแปรแทรกซ้อนเรื่องแสง",
+    "",
+    "ผลต่างจริงแต่บอกสาเหตุไม่ได้ เพราะแสงก็ต่างกันด้วย",
+    "ผักบุ้งตอบสนองต่อธาตุอาหารได้ เหตุผลนี้ไม่ถูกต้องทางชีววิทยา",
+    "น้ำหนักแห้งเป็นตัวชี้วัดที่ดี แต่ไม่ใช่จุดบกพร่องหลัก ปัญหาหลักคือแสงไม่เท่ากัน"
+   ],
+   "tip": "เปลี่ยนตัวแปรต้นทีละตัว ถ้าเปลี่ยนสองอย่างพร้อมกันจะบอกไม่ได้ว่าผลมาจากอะไร"
+  },
+  {
+   "id": "dq-20261206-13",
+   "group": "tpat3",
+   "subject": "TPAT3",
+   "topic": "ความสนใจวิทย์-เทค-วิศวะ",
+   "diff": 1,
+   "q": "เทศบาลต้องการออกแบบระบบบำบัดน้ำเสียรวมของเมืองและติดตามคุณภาพน้ำที่ปล่อยลงแม่น้ำ งานนี้เกี่ยวข้องกับสาขาวิศวกรรมใดโดยตรงที่สุด",
+   "c": [
+    "วิศวกรรมสิ่งแวดล้อม",
+    "วิศวกรรมอิเล็กทรอนิกส์",
+    "วิศวกรรมการบินและอวกาศ",
+    "วิศวกรรมคอมพิวเตอร์",
+    "วิศวกรรมอุตสาหการ"
+   ],
+   "a": 0,
+   "exp": "วิศวกรรมสิ่งแวดล้อมดูแลการบำบัดน้ำเสีย ขยะ มลพิษทางอากาศ และคุณภาพน้ำโดยตรง (อาจทำงานร่วมกับวิศวกรรมโยธาด้านโครงสร้างท่อ)",
+   "why": [
+    "",
+    "เกี่ยวกับวงจรและอุปกรณ์อิเล็กทรอนิกส์ อาจใช้ในเซนเซอร์ แต่ไม่ใช่งานหลัก",
+    "เกี่ยวกับอากาศยานและยานอวกาศ ไม่เกี่ยวกับน้ำเสีย",
+    "เกี่ยวกับฮาร์ดแวร์และซอฟต์แวร์ อาจช่วยระบบติดตาม แต่ไม่ใช่สาขาหลัก",
+    "เน้นการจัดการกระบวนการผลิตและประสิทธิภาพโรงงาน ไม่ใช่การบำบัดน้ำ"
+   ],
+   "tip": "น้ำ อากาศ ขยะ มลพิษ → วิศวกรรมสิ่งแวดล้อม"
+  },
+  {
+   "id": "dq-20261206-14",
+   "group": "tpat3",
+   "subject": "TPAT3",
+   "topic": "ความสนใจวิทย์-เทค-วิศวะ",
+   "diff": 2,
+   "q": "หูฟังตัดเสียงรบกวนแบบแอ็กทีฟ (Active Noise Cancelling) ใช้ไมโครโฟนรับเสียงรอบตัวแล้วสร้างคลื่นเสียงขึ้นใหม่ส่งเข้าหู หลักการทางฟิสิกส์ที่ทำให้เสียงรบกวนเบาลงคือข้อใด",
+   "c": [
+    "การสะท้อนของเสียงออกจากผิวนอกของครอบหูฟัง",
+    "การแทรกสอดแบบหักล้างกับคลื่นที่มีเฟสตรงข้าม",
+    "การหักเหของเสียงเมื่อผ่านฟองน้ำในหูฟัง",
+    "การสั่นพ้องของเสียงที่ความถี่ธรรมชาติของหู",
+    "การเลี้ยวเบนของเสียงรอบขอบครอบหูฟัง"
+   ],
+   "a": 1,
+   "exp": "หูฟังสร้างคลื่นเสียงที่มีแอมพลิจูดใกล้เคียงแต่เฟสตรงข้าม (ต่างเฟส 180°) กับเสียงรบกวน เมื่อรวมกันจึงหักล้างกัน (destructive interference) ทำให้เสียงรบกวนลดลง",
+   "why": [
+    "การสะท้อนเป็นการกันเสียงแบบพาสซีฟของครอบหู ไม่ใช่กลไกของระบบแอ็กทีฟ",
+    "",
+    "การหักเหเป็นการเปลี่ยนทิศของคลื่นเมื่อผ่านตัวกลาง ไม่ได้ลดความดังโดยตรง",
+    "การสั่นพ้องจะทำให้เสียงดังขึ้น ไม่ใช่เบาลง",
+    "การเลี้ยวเบนทำให้เสียงอ้อมเข้ามาได้มากขึ้น ไม่ช่วยตัดเสียง"
+   ],
+   "tip": "คลื่นสองขบวนเฟสตรงข้ามรวมกัน → แอมพลิจูดลดลง"
+  },
+  {
+   "id": "dq-20261206-15",
+   "group": "tpat3",
+   "subject": "TPAT3",
+   "topic": "ความสนใจวิทย์-เทค-วิศวะ",
+   "diff": 2,
+   "q": "แผงโซลาร์เซลล์บนหลังคาบ้านที่ผลิตไฟฟ้าได้โดยตรงทำงานด้วยหลักการใด",
+   "c": [
+    "แสงอาทิตย์ทำให้น้ำเดือดเป็นไอไปหมุนกังหันเพื่อปั่นไฟ",
+    "แสงกระตุ้นอิเล็กตรอนในสารกึ่งตัวนำให้เกิดกระแสไฟฟ้า",
+    "ความร้อนจากแดดทำให้แม่เหล็กในแผงหมุนจนเกิดไฟฟ้า",
+    "แสงทำให้ลวดโลหะในแผงขยายตัวแล้วไปกดสวิตช์ไฟ",
+    "แผงเก็บความร้อนไว้แล้วค่อยปล่อยเป็นไฟฟ้าในตอนกลางคืน"
+   ],
+   "a": 1,
+   "exp": "เซลล์แสงอาทิตย์ทำจากสารกึ่งตัวนำ (เช่น ซิลิคอนที่มีรอยต่อ p–n) เมื่อโฟตอนกระทบจะกระตุ้นอิเล็กตรอนให้หลุดเป็นอิสระ สนามไฟฟ้าที่รอยต่อแยกประจุออกจึงเกิดกระแส เรียกว่าปรากฏการณ์โฟโตโวลตาอิก",
+   "why": [
+    "เป็นหลักการของโรงไฟฟ้าพลังแสงอาทิตย์แบบรวมความร้อน ไม่ใช่แผงบนหลังคา",
+    "",
+    "แผงโซลาร์เซลล์ไม่มีชิ้นส่วนเคลื่อนที่หรือแม่เหล็กหมุน",
+    "ไม่มีกลไกการขยายตัวทางความร้อนไปกดสวิตช์ในแผงโซลาร์เซลล์",
+    "แผงไม่ได้เก็บพลังงาน ตอนกลางคืนต้องใช้แบตเตอรี่แยกต่างหาก"
+   ],
+   "tip": "โฟโตโวลตาอิก = แสง → ไฟฟ้าโดยตรง ผ่านสารกึ่งตัวนำ"
+  },
+  {
+   "id": "dq-20261206-16",
+   "group": "tgat",
+   "subject": "TGAT1",
+   "topic": "บทสนทนาสั้น",
+   "diff": 1,
+   "q": "Ploy: I'm so sorry I'm late. My bus broke down halfway here.\nMr. Grant: ______",
+   "c": [
+    "You're welcome. It was really nothing at all.",
+    "Don't worry. We haven't started the meeting yet.",
+    "Yes, I'd love to take the bus with you later.",
+    "No, I don't usually take that bus to work.",
+    "That's right. It's already ten past nine now."
+   ],
+   "a": 1,
+   "exp": "Ploy ขอโทษที่มาสาย คำตอบที่เหมาะคือการปลอบว่าไม่เป็นไร เพราะยังไม่ได้เริ่มประชุม",
+   "why": [
+    "\"You're welcome\" ใช้ตอบคำขอบคุณ ไม่ใช่คำขอโทษ",
+    "",
+    "เป็นการตอบรับคำชวน ซึ่งไม่มีใครชวน",
+    "พูดถึงตัวเองเรื่องรถบัส ไม่ตอบสนองต่อคำขอโทษ",
+    "ยืนยันว่าสายจริงแบบห้วน ๆ ไม่ใช่การตอบคำขอโทษที่สุภาพ"
+   ],
+   "tip": "ตอบคำขอโทษ: Don't worry / No problem / That's all right"
+  },
+  {
+   "id": "dq-20261206-17",
+   "group": "tgat",
+   "subject": "TGAT1",
+   "topic": "บทสนทนาสั้น",
+   "diff": 2,
+   "q": "Passenger: Would you mind if I opened the window a little?\nMan next to her: ______",
+   "c": [
+    "Yes, please open it. I'm feeling a bit warm too.",
+    "Not at all. Go ahead, it is quite stuffy in here.",
+    "Yes, I would. Thank you for opening it for me.",
+    "No, I mind it. The window is already open.",
+    "Of course I mind. Please feel free to open it."
+   ],
+   "a": 1,
+   "exp": "\"Would you mind if...?\" แปลว่า \"คุณจะรังเกียจไหมถ้า...\" การอนุญาตต้องตอบเชิงปฏิเสธ เช่น \"Not at all\" (ไม่รังเกียจเลย) แล้วตามด้วย Go ahead",
+   "why": [
+    "\"Yes\" ในที่นี้แปลว่า \"ใช่ ฉันรังเกียจ\" ขัดกับประโยคต่อมาที่ให้เปิด",
+    "",
+    "\"Yes, I would\" แปลว่ารังเกียจ แต่กลับขอบคุณที่เปิด ขัดแย้งกันเอง",
+    "ภาษาผิด (No, I mind it) และขัดกับคำถามที่บอกว่าจะเปิดหน้าต่าง",
+    "บอกว่ารังเกียจ แต่กลับให้เปิดได้ตามสบาย ขัดแย้งกันเอง"
+   ],
+   "tip": "Would you mind...? → อนุญาต = Not at all / No, go ahead"
+  },
+  {
+   "id": "dq-20261206-18",
+   "group": "tgat",
+   "subject": "TGAT1",
+   "topic": "บทสนทนาสั้น",
+   "diff": 2,
+   "q": "Tom: Could you give me a hand with these boxes? They're heavier than they look.\nSara: ______",
+   "c": [
+    "Sure. I gave them a hand yesterday as well.",
+    "Sure. Where would you like me to put them?",
+    "No thanks. I've already had my lunch today.",
+    "I'd love to. My hands are a bit cold now.",
+    "Yes, they look much lighter than they are."
+   ],
+   "a": 1,
+   "exp": "\"Give someone a hand\" = ช่วยเหลือ Sara ตอบรับและถามต่อว่าจะให้วางไว้ที่ไหน จึงสอดคล้องกับบริบทที่สุด",
+   "why": [
+    "ตีความ \"give a hand\" ผิด และ \"ช่วยกล่อง\" เมื่อวานไม่สมเหตุสมผล",
+    "",
+    "\"No thanks\" ใช้ปฏิเสธข้อเสนอ เช่น อาหาร ไม่ใช่คำขอให้ช่วย",
+    "ตีความ \"hand\" ตามตัวอักษรว่ามือ ไม่เข้ากับคำขอความช่วยเหลือ",
+    "กลับความหมายของ Tom ที่บอกว่ากล่องหนักกว่าที่เห็น"
+   ],
+   "tip": "give someone a hand = help someone"
+  },
+  {
+   "id": "dq-20261206-19",
+   "group": "tgat",
+   "subject": "TGAT1",
+   "topic": "บทสนทนายาว",
+   "diff": 1,
+   "passage": "Pharmacist: Good afternoon. How can I help you?\nCustomer: Hi. I've had a sore throat and a runny nose since Tuesday. (1) ______\nPharmacist: Do you have a fever, or are you allergic to any medicine?\nCustomer: No fever, but I'm allergic to penicillin.\nPharmacist: Thanks for telling me. (2) ______ These lozenges will ease the pain, and this syrup helps with a runny nose. It may make you drowsy, though.\nCustomer: Oh. I have to drive to work early tomorrow morning.\nPharmacist: (3) ______ Take it only before bed, and if you still feel unwell after five days, please see a doctor.\nCustomer: Great. Thank you so much.",
+   "q": "Read the conversation at the pharmacy. Which sentence best completes blank (1), right after the customer describes the sore throat and runny nose?",
+   "c": [
+    "Is there anything you'd recommend for that?",
+    "I've already finished the medicine you gave me.",
+    "My doctor told me to stop taking all antibiotics.",
+    "Do you sell anything for a headache and fever?",
+    "Could you tell me where the nearest bank is?"
+   ],
+   "a": 0,
+   "exp": "ลูกค้าเล่าอาการแล้วขอคำแนะนำยา เภสัชกรจึงซักถามต่อเรื่องไข้และการแพ้ยา",
+   "why": [
+    "",
+    "ไม่มีข้อมูลว่าเคยได้รับยาจากร้านนี้มาก่อน",
+    "ไม่เกี่ยวกับอาการที่เพิ่งเล่า และไม่มีการพูดถึงหมอมาก่อน",
+    "ขัดกับที่ลูกค้าบอกภายหลังว่าไม่มีไข้",
+    "ไม่เกี่ยวข้องกับสถานการณ์ในร้านขายยา"
+   ]
+  },
+  {
+   "id": "dq-20261206-20",
+   "group": "tgat",
+   "subject": "TGAT1",
+   "topic": "บทสนทนายาว",
+   "diff": 2,
+   "passage": "Pharmacist: Good afternoon. How can I help you?\nCustomer: Hi. I've had a sore throat and a runny nose since Tuesday. (1) ______\nPharmacist: Do you have a fever, or are you allergic to any medicine?\nCustomer: No fever, but I'm allergic to penicillin.\nPharmacist: Thanks for telling me. (2) ______ These lozenges will ease the pain, and this syrup helps with a runny nose. It may make you drowsy, though.\nCustomer: Oh. I have to drive to work early tomorrow morning.\nPharmacist: (3) ______ Take it only before bed, and if you still feel unwell after five days, please see a doctor.\nCustomer: Great. Thank you so much.",
+   "q": "In the pharmacy conversation, the pharmacist learns that the customer is allergic to penicillin and has no fever. Which sentence best fits blank (2)?",
+   "c": [
+    "In that case, I'll give you a full course of penicillin.",
+    "It sounds like a cold, so you won't need antibiotics.",
+    "You should go straight to the emergency room now.",
+    "Sorry, we don't sell anything for colds in this shop.",
+    "Then please come back again when your fever is gone."
+   ],
+   "a": 1,
+   "exp": "อาการเป็นหวัดธรรมดา เภสัชกรจึงบอกว่าไม่ต้องใช้ยาปฏิชีวนะ แล้วแนะนำยาอมกับยาน้ำ ซึ่งสอดคล้องกับประโยคถัดไป",
+   "why": [
+    "ขัดกับข้อมูลที่ลูกค้าแพ้เพนิซิลลิน",
+    "",
+    "อาการเล็กน้อย ไม่จำเป็นต้องไปห้องฉุกเฉิน และขัดกับที่เภสัชกรแนะนำยาต่อ",
+    "ขัดกับประโยคต่อมาที่เภสัชกรแนะนำยาอมและยาน้ำ",
+    "ลูกค้าบอกแล้วว่าไม่มีไข้"
+   ]
+  },
+  {
+   "id": "dq-20261206-21",
+   "group": "tgat",
+   "subject": "TGAT1",
+   "topic": "บทสนทนายาว",
+   "diff": 3,
+   "passage": "Pharmacist: Good afternoon. How can I help you?\nCustomer: Hi. I've had a sore throat and a runny nose since Tuesday. (1) ______\nPharmacist: Do you have a fever, or are you allergic to any medicine?\nCustomer: No fever, but I'm allergic to penicillin.\nPharmacist: Thanks for telling me. (2) ______ These lozenges will ease the pain, and this syrup helps with a runny nose. It may make you drowsy, though.\nCustomer: Oh. I have to drive to work early tomorrow morning.\nPharmacist: (3) ______ Take it only before bed, and if you still feel unwell after five days, please see a doctor.\nCustomer: Great. Thank you so much.",
+   "q": "Near the end of the pharmacy conversation, the customer says she must drive early the next morning. What should the pharmacist say in blank (3)?",
+   "c": [
+    "Then you should take a double dose in the morning.",
+    "In that case, don't take the syrup during the day.",
+    "That's fine. It won't affect your driving at all.",
+    "Then you'd better buy a second bottle just in case.",
+    "Good. The drowsiness will help you stay alert."
+   ],
+   "a": 1,
+   "exp": "ยาน้ำอาจทำให้ง่วง เภสัชกรจึงแนะนำว่าอย่ากินระหว่างวัน และประโยคต่อมาก็บอกให้กินก่อนนอนเท่านั้น",
+   "why": [
+    "การกินเพิ่มเป็นสองเท่าตอนเช้าอันตรายและทำให้ง่วงมากขึ้นขณะขับรถ",
+    "",
+    "ขัดกับที่เภสัชกรเพิ่งบอกว่ายาอาจทำให้ง่วง",
+    "ไม่ได้แก้ปัญหาเรื่องความง่วงขณะขับรถ",
+    "ความง่วงไม่ได้ช่วยให้ตื่นตัว ขัดกันเอง"
+   ]
+  },
+  {
+   "id": "dq-20261206-22",
+   "group": "tgat",
+   "subject": "TGAT1",
+   "topic": "เติมข้อความ (Cloze)",
+   "diff": 2,
+   "passage": "Community gardens are becoming increasingly popular in crowded cities. Residents who (1) ______ never grown anything before are learning to plant vegetables on rooftops and in empty lots. Besides providing fresh food, these gardens (2) ______ neighbours a reason to meet and talk. Some cities now offer small grants to groups that turn unused land into green space, (3) ______ the gardens also help cool the surrounding streets.",
+   "q": "Blank (1): \"Residents who ______ never grown anything before are learning to plant vegetables on rooftops.\" Which option is grammatically correct?",
+   "c": [
+    "has",
+    "have",
+    "had been",
+    "having",
+    "were"
+   ],
+   "a": 1,
+   "exp": "ประธานของ who คือ Residents (พหูพจน์) และเป็นประสบการณ์จนถึงปัจจุบัน ใช้ present perfect: have + never + grown",
+   "why": [
+    "has ใช้กับประธานเอกพจน์ แต่ Residents เป็นพหูพจน์",
+    "",
+    "had been grown จะเป็นรูป passive แปลว่าถูกปลูก ไม่เข้ากับความหมาย",
+    "having ไม่สามารถเป็นกริยาแท้ในอนุประโยค who ได้",
+    "were never grown เป็น passive ความหมายผิด (ผู้อยู่อาศัยถูกปลูก)"
+   ],
+   "tip": "who + กริยา ต้องสอดคล้องกับคำนามที่ who แทน"
+  },
+  {
+   "id": "dq-20261206-23",
+   "group": "tgat",
+   "subject": "TGAT1",
+   "topic": "เติมข้อความ (Cloze)",
+   "diff": 2,
+   "passage": "Community gardens are becoming increasingly popular in crowded cities. Residents who (1) ______ never grown anything before are learning to plant vegetables on rooftops and in empty lots. Besides providing fresh food, these gardens (2) ______ neighbours a reason to meet and talk. Some cities now offer small grants to groups that turn unused land into green space, (3) ______ the gardens also help cool the surrounding streets.",
+   "q": "Blank (2): \"Besides providing fresh food, these gardens ______ neighbours a reason to meet and talk.\" Choose the best verb.",
+   "c": [
+    "allow",
+    "give",
+    "let",
+    "make",
+    "take"
+   ],
+   "a": 1,
+   "exp": "โครงสร้าง give + someone + something: give neighbours a reason (ให้เหตุผล/โอกาสแก่เพื่อนบ้าน)",
+   "why": [
+    "allow ต้องตามด้วย someone to do something ไม่ใช่ allow someone a reason",
+    "",
+    "let ต้องตามด้วย someone + do (กริยาช่อง 1) ไม่ใช้กับคำนาม a reason",
+    "make someone a reason ไม่ใช่สำนวนที่ถูกต้องในความหมายนี้",
+    "take neighbours a reason ไม่มีความหมาย ใช้ผิดโครงสร้าง"
+   ],
+   "tip": "give sb sth / allow sb to do / let sb do"
+  },
+  {
+   "id": "dq-20261206-24",
+   "group": "tgat",
+   "subject": "TGAT1",
+   "topic": "เติมข้อความ (Cloze)",
+   "diff": 3,
+   "passage": "Community gardens are becoming increasingly popular in crowded cities. Residents who (1) ______ never grown anything before are learning to plant vegetables on rooftops and in empty lots. Besides providing fresh food, these gardens (2) ______ neighbours a reason to meet and talk. Some cities now offer small grants to groups that turn unused land into green space, (3) ______ the gardens also help cool the surrounding streets.",
+   "q": "Blank (3): \"Some cities now offer small grants to groups that turn unused land into green space, ______ the gardens also help cool the surrounding streets.\" Which connector fits best?",
+   "c": [
+    "although",
+    "because",
+    "despite",
+    "unless",
+    "whereas"
+   ],
+   "a": 1,
+   "exp": "ส่วนหลังให้เหตุผลว่าทำไมเมืองจึงให้ทุนสนับสนุน (สวนยังช่วยลดความร้อนของถนนรอบ ๆ) จึงใช้ because",
+   "why": [
+    "although แสดงความขัดแย้ง แต่สองส่วนนี้สนับสนุนกัน ไม่ได้ขัดแย้ง",
+    "",
+    "despite เป็นบุพบท ต้องตามด้วยคำนาม ไม่ใช่อนุประโยค",
+    "unless แปลว่า \"เว้นแต่\" ทำให้ความหมายผิด",
+    "whereas ใช้เปรียบเทียบความแตกต่างของสองสิ่ง ไม่ใช่ให้เหตุผล"
+   ],
+   "tip": "ดูความสัมพันธ์ของสองส่วน: เหตุผล (because) / ขัดแย้ง (although) / เงื่อนไข (unless)"
+  },
+  {
+   "id": "dq-20261206-25",
+   "group": "tgat",
+   "subject": "TGAT1",
+   "topic": "อ่านจับใจความ",
+   "diff": 2,
+   "passage": "For much of the early 2000s, overnight trains in Europe seemed to be heading for extinction. Cheap flights made it faster and often cheaper to cross the continent, and many rail companies cut sleeper services that were losing money. Over the past decade, however, several routes have been revived. Part of the reason is environmental: a passenger travelling by train typically produces only a fraction of the carbon emissions of the same journey by air. Travellers also point out that a night train saves the cost of a hotel and delivers them to the city centre rather than to a distant airport.\n\nYet the revival faces obstacles. Sleeper carriages are expensive to build, and each one carries far fewer people than a regular coach, so tickets cannot always compete with budget airlines. Operators must also negotiate with several national rail networks, each with its own rules and fees, for a single journey. Supporters argue that governments should help by reducing track-access charges for night services.",
+   "q": "Which statement best expresses the central idea of the article on overnight rail travel in Europe?",
+   "c": [
+    "Why budget airlines have replaced all sleeper trains in Europe",
+    "The comeback of European night trains and the problems it faces",
+    "How to build cheaper sleeper carriages for European railways",
+    "Rules that national rail networks use to set their ticket prices",
+    "The environmental damage caused by flying across Europe"
+   ],
+   "a": 1,
+   "exp": "ย่อหน้าแรกเล่าว่ารถไฟกลางคืนเคยเกือบหายไปแล้วกลับมาฟื้นตัว (เพราะสิ่งแวดล้อมและความสะดวก) ย่อหน้าที่สองบอกอุปสรรค จึงเป็นใจความหลัก",
+   "why": [
+    "ขัดกับเนื้อเรื่องที่บอกว่าหลายเส้นทางกลับมาให้บริการแล้ว",
+    "",
+    "การสร้างตู้นอนราคาแพงเป็นเพียงอุปสรรคหนึ่ง ไม่ใช่ใจความหลัก",
+    "กฎของเครือข่ายรถไฟเป็นรายละเอียดย่อยเท่านั้น",
+    "ผลต่อสิ่งแวดล้อมเป็นเพียงเหตุผลหนึ่งของการฟื้นตัว กว้างไม่พอ"
+   ]
+  },
+  {
+   "id": "dq-20261206-26",
+   "group": "tgat",
+   "subject": "TGAT1",
+   "topic": "อ่านจับใจความ",
+   "diff": 2,
+   "passage": "For much of the early 2000s, overnight trains in Europe seemed to be heading for extinction. Cheap flights made it faster and often cheaper to cross the continent, and many rail companies cut sleeper services that were losing money. Over the past decade, however, several routes have been revived. Part of the reason is environmental: a passenger travelling by train typically produces only a fraction of the carbon emissions of the same journey by air. Travellers also point out that a night train saves the cost of a hotel and delivers them to the city centre rather than to a distant airport.\n\nYet the revival faces obstacles. Sleeper carriages are expensive to build, and each one carries far fewer people than a regular coach, so tickets cannot always compete with budget airlines. Operators must also negotiate with several national rail networks, each with its own rules and fees, for a single journey. Supporters argue that governments should help by reducing track-access charges for night services.",
+   "q": "According to the passage, which is NOT mentioned as an advantage of night trains?",
+   "c": [
+    "They produce far less carbon than flying.",
+    "They save travellers the cost of a hotel.",
+    "They arrive in the centre of the city.",
+    "They cross the continent faster than planes.",
+    "They spare travellers a trip to a far airport."
+   ],
+   "a": 3,
+   "exp": "เนื้อเรื่องบอกตรงข้ามว่าเครื่องบินราคาถูก \"เร็วกว่า\" การข้ามทวีปด้วยรถไฟ ส่วนข้ออื่นเป็นข้อดีที่ระบุไว้หรือสื่อความไว้",
+   "why": [
+    "ระบุว่าการปล่อยคาร์บอนเป็นเพียงส่วนน้อยเมื่อเทียบกับเครื่องบิน",
+    "ระบุว่าประหยัดค่าโรงแรม",
+    "ระบุว่าพาไปถึงใจกลางเมืองแทนสนามบินที่อยู่ไกล",
+    "",
+    "ระบุว่าพาไปถึงใจกลางเมือง \"แทนที่จะไปสนามบินที่อยู่ไกล\""
+   ]
+  },
+  {
+   "id": "dq-20261206-27",
+   "group": "tgat",
+   "subject": "TGAT1",
+   "topic": "อ่านจับใจความ",
+   "diff": 3,
+   "passage": "For much of the early 2000s, overnight trains in Europe seemed to be heading for extinction. Cheap flights made it faster and often cheaper to cross the continent, and many rail companies cut sleeper services that were losing money. Over the past decade, however, several routes have been revived. Part of the reason is environmental: a passenger travelling by train typically produces only a fraction of the carbon emissions of the same journey by air. Travellers also point out that a night train saves the cost of a hotel and delivers them to the city centre rather than to a distant airport.\n\nYet the revival faces obstacles. Sleeper carriages are expensive to build, and each one carries far fewer people than a regular coach, so tickets cannot always compete with budget airlines. Operators must also negotiate with several national rail networks, each with its own rules and fees, for a single journey. Supporters argue that governments should help by reducing track-access charges for night services.",
+   "q": "Why do supporters want governments to reduce track-access charges for night services?",
+   "c": [
+    "To force budget airlines to raise their ticket prices",
+    "To help night-train tickets compete on price",
+    "To make sleeper carriages hold more passengers",
+    "To let one company run every national rail network",
+    "To pay for building new airports outside the cities"
+   ],
+   "a": 1,
+   "exp": "อุปสรรคหลักคือค่าใช้จ่ายสูงทำให้ตั๋วสู้สายการบินราคาประหยัดไม่ได้ การลดค่าใช้ราง (ต้นทุนของผู้ให้บริการ) จะช่วยให้ตั้งราคาตั๋วแข่งขันได้",
+   "why": [
+    "ค่าใช้รางเป็นต้นทุนของรถไฟ ไม่ได้มีผลบังคับสายการบิน",
+    "",
+    "ค่าธรรมเนียมไม่เกี่ยวกับความจุของตู้นอน",
+    "ไม่มีการพูดถึงการรวมเครือข่ายรถไฟเป็นบริษัทเดียว",
+    "ไม่เกี่ยวกับการสร้างสนามบิน"
+   ]
+  },
+  {
+   "id": "dq-20261206-28",
+   "group": "alevel",
+   "subject": "คณิต",
+   "topic": "คณิต: พีชคณิตและฟังก์ชัน",
+   "diff": 2,
+   "type": "num",
+   "q": "ถ้า f(x) = 3x − 1 และ g(x) = x² + 2x แล้ว g(f(1)) − f(g(−2)) มีค่าเท่าใด",
+   "ans": 9,
+   "tol": 0,
+   "unit": "",
+   "exp": "f(1) = 2 → g(2) = 4 + 4 = 8\ng(−2) = 4 − 4 = 0 → f(0) = −1\nผลลัพธ์ = 8 − (−1) = 9",
+   "wrong": [
+    [
+     7,
+     "บวก −1 แทนการลบ (8 + (−1)) ลืมว่าลบจำนวนลบต้องกลายเป็นบวก"
+    ],
+    [
+     -27,
+     "สลับลำดับการประกอบ คิด f(g(1)) − g(f(−2)) = 8 − 35"
+    ]
+   ]
+  },
+  {
+   "id": "dq-20261206-29",
+   "group": "alevel",
+   "subject": "คณิต",
+   "topic": "คณิต: พีชคณิตและฟังก์ชัน",
+   "diff": 3,
+   "q": "ค่า x ที่ทำให้สมการเลขชี้กำลัง 2^(x+1) + 2^(x−1) = 40 เป็นจริงคือข้อใด",
+   "c": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "a": 1,
+   "exp": "แยกตัวร่วม 2ˣ: 2ˣ(2 + 1/2) = 40 → 2ˣ · 5/2 = 40 → 2ˣ = 16 → x = 4",
+   "why": [
+    "คิด 2^(x+1) + 2^(x−1) = 2^(2x) แล้วแก้ผิด หรือรวมเลขชี้กำลังเป็น 2ˣ · 5 = 40 → 2ˣ = 8",
+    "",
+    "คิดว่า 2ˣ(2 + 1/2) = 40 → 2ˣ = 32 จากการคูณ 2/5 ผิดเป็นหารครึ่ง",
+    "นำเลขชี้กำลังมาบวกกัน (x + 1) + (x − 1) = 2x แล้วเทียบกับ 40 ≈ 2^5.3 ปัดผิด",
+    "ตอบค่า 2ˣ ⁄ 2 = 8 แทนค่า x"
+   ],
+   "tip": "แยกตัวร่วม aˣ ออกมาก่อน แล้วค่อยแก้ aˣ = ค่าคงที่"
+  },
+  {
+   "id": "dq-20261206-30",
+   "group": "alevel",
+   "subject": "คณิต",
+   "topic": "คณิต: พีชคณิตและฟังก์ชัน",
+   "diff": 3,
+   "q": "จำนวนเต็ม x ที่สอดคล้องกับทั้งสองเงื่อนไข |2x − 5| < 7 และ x² ≥ 4 มีทั้งหมดกี่จำนวน",
+   "c": [
+    "3 จำนวน",
+    "4 จำนวน",
+    "5 จำนวน",
+    "6 จำนวน",
+    "7 จำนวน"
+   ],
+   "a": 1,
+   "exp": "|2x − 5| < 7 → −7 < 2x − 5 < 7 → −1 < x < 6 → x ∈ {0, 1, 2, 3, 4, 5}\nx² ≥ 4 → x ≤ −2 หรือ x ≥ 2 → เหลือ {2, 3, 4, 5} = 4 จำนวน",
+   "why": [
+    "ตัด x = 2 ออก เพราะใช้ x² > 4 แทน ≥",
+    "",
+    "ตัดเฉพาะ x = 0 แต่ลืมตัด x = 1",
+    "นับเฉพาะเงื่อนไขค่าสัมบูรณ์ (0 ถึง 5) ลืมเงื่อนไข x² ≥ 4",
+    "แก้ค่าสัมบูรณ์ผิดเป็น −1 ≤ x ≤ 6 จึงนับเกิน"
+   ]
+  },
+  {
+   "id": "dq-20261206-31",
+   "group": "alevel",
+   "subject": "คณิต",
+   "topic": "คณิต: ตรีโกณ เวกเตอร์ เมทริกซ์",
+   "diff": 3,
+   "type": "num",
+   "q": "กำหนดเมทริกซ์ A = [[2, 1, 0], [1, 3, −1], [0, 2, 4]] (เขียนทีละแถว) จงหาค่า det(2Aᵀ)",
+   "ans": 192,
+   "tol": 0,
+   "unit": "",
+   "exp": "det A = 2(3·4 − (−1)·2) − 1(1·4 − (−1)·0) + 0 = 2(14) − 4 = 24\ndet(Aᵀ) = det A = 24\nเมทริกซ์ 3×3: det(2Aᵀ) = 2³ · 24 = 192",
+   "wrong": [
+    [
+     48,
+     "คูณ 2 เพียงครั้งเดียว (ลืมว่าต้องยกกำลังตามมิติ 3)"
+    ],
+    [
+     96,
+     "คูณ 2² ราวกับเป็นเมทริกซ์ 2×2"
+    ],
+    [
+     24,
+     "ลืมตัวคูณ 2 คิดเฉพาะ det(Aᵀ)"
+    ]
+   ]
+  },
+  {
+   "id": "dq-20261206-32",
+   "group": "alevel",
+   "subject": "คณิต",
+   "topic": "คณิต: ตรีโกณ เวกเตอร์ เมทริกซ์",
+   "diff": 2,
+   "q": "เวกเตอร์ a และ b มีขนาด |a| = 3, |b| = 4 และ |a + b| = √37 ขนาดของเวกเตอร์ a − b เท่ากับเท่าใด",
+   "c": [
+    "√13",
+    "4",
+    "√19",
+    "5",
+    "√37"
+   ],
+   "a": 0,
+   "exp": "|a + b|² = |a|² + |b|² + 2a·b → 37 = 9 + 16 + 2a·b → a·b = 6\n|a − b|² = 9 + 16 − 2(6) = 13 → |a − b| = √13",
+   "why": [
+    "",
+    "คิดว่า |a − b| = |b| เพราะเห็นว่า a เล็กกว่า b",
+    "ลบ a·b เพียงครั้งเดียว (25 − 6) ลืมคูณ 2",
+    "คิดว่า a ตั้งฉากกับ b จึงใช้ √(9 + 16) ทั้งที่ a·b ≠ 0",
+    "คิดว่า |a − b| = |a + b| เสมอ ซึ่งจริงเฉพาะกรณีตั้งฉาก"
+   ],
+   "tip": "|a ± b|² = |a|² + |b|² ± 2a·b"
+  },
+  {
+   "id": "dq-20261206-33",
+   "group": "alevel",
+   "subject": "คณิต",
+   "topic": "คณิต: ตรีโกณ เวกเตอร์ เมทริกซ์",
+   "diff": 3,
+   "q": "ถ้า sin x + cos x = 1/2 แล้ว sin³x + cos³x มีค่าเท่าใด",
+   "c": [
+    "3/8",
+    "1/2",
+    "5/8",
+    "11/16",
+    "13/16"
+   ],
+   "a": 3,
+   "exp": "ยกกำลังสอง: 1 + 2 sin x cos x = 1/4 → sin x cos x = −3/8\nsin³x + cos³x = (sin x + cos x)(1 − sin x cos x) = (1/2)(1 + 3/8) = 11/16",
+   "why": [
+    "ตอบ |sin x cos x| = 3/8 ไม่ใช่ค่าที่ถาม",
+    "คิดว่า sin³x + cos³x = sin x + cos x",
+    "ใช้ sin x cos x = −1/4 จากการยกกำลังสองผิด จึงได้ (1/2)(1 + 1/4) = 5/8",
+    "",
+    "ใช้ sin x cos x = −5/8 จากการย้ายข้างผิด จึงได้ (1/2)(1 + 5/8) = 13/16"
+   ],
+   "tip": "a³ + b³ = (a + b)(a² − ab + b²) และ sin²x + cos²x = 1"
+  },
+  {
+   "id": "dq-20261206-34",
+   "group": "alevel",
+   "subject": "คณิต",
+   "topic": "คณิต: แคลคูลัสและความน่าจะเป็น",
+   "diff": 2,
+   "type": "num",
+   "q": "ถังเก็บน้ำทรงกระบอกตั้งตรง รัศมีฐาน 2 เมตร กำลังเติมน้ำเข้าด้วยอัตรา 0.5π ลูกบาศก์เมตรต่อนาที ระดับน้ำในถังสูงขึ้นด้วยอัตรากี่เมตรต่อนาที",
+   "ans": 0.125,
+   "tol": 0.001,
+   "unit": "m/min",
+   "exp": "V = πr²h = 4πh → dV/dt = 4π · dh/dt\n0.5π = 4π · dh/dt → dh/dt = 0.5/4 = 0.125 m/min",
+   "wrong": [
+    [
+     0.25,
+     "ใช้ r แทน r² (V = 2πh)"
+    ],
+    [
+     0.04,
+     "ตัด π เพียงฝั่งเดียว ได้ 0.5/(4π) ≈ 0.04"
+    ]
+   ]
+  },
+  {
+   "id": "dq-20261206-35",
+   "group": "alevel",
+   "subject": "คณิต",
+   "topic": "คณิต: แคลคูลัสและความน่าจะเป็น",
+   "diff": 3,
+   "q": "กล่อง A มีลูกบอลแดง 3 ลูก น้ำเงิน 2 ลูก กล่อง B มีลูกบอลแดง 1 ลูก น้ำเงิน 4 ลูก โยนเหรียญเที่ยงตรงเพื่อเลือกกล่อง (หัว = A, ก้อย = B) แล้วหยิบลูกบอล 1 ลูกจากกล่องที่เลือก ถ้าลูกที่หยิบได้เป็นสีแดง ความน่าจะเป็นที่ลูกนั้นมาจากกล่อง A เท่ากับเท่าใด",
+   "c": [
+    "1/4",
+    "3/5",
+    "2/3",
+    "3/4",
+    "4/5"
+   ],
+   "a": 3,
+   "exp": "P(แดง ∩ A) = ½ × 3/5 = 3/10, P(แดง ∩ B) = ½ × 1/5 = 1/10\nP(แดง) = 4/10\nP(A | แดง) = (3/10) ÷ (4/10) = 3/4",
+   "why": [
+    "เป็น P(B | แดง) สลับกล่อง",
+    "ใช้ P(แดง | A) = 3/5 สลับเงื่อนไข",
+    "คิดจากลูกแดงรวม 4 ลูกแต่ใช้ตัวส่วนผิดเป็น 6",
+    "",
+    "คิดว่าลูกแดงทั้งหมด 4 ลูก มาจาก A 3 ลูก แล้วบวกโอกาสเลือกกล่องเพิ่มผิด ๆ"
+   ],
+   "tip": "Bayes: P(A|แดง) = P(A ∩ แดง) / P(แดง) ใช้แผนภาพต้นไม้ช่วย"
+  },
+  {
+   "id": "dq-20261206-36",
+   "group": "alevel",
+   "subject": "คณิต",
+   "topic": "คณิต: แคลคูลัสและความน่าจะเป็น",
+   "diff": 3,
+   "type": "num",
+   "q": "กำหนด f(x) = x³ − 6x² + 9x + 2 บนช่วงปิด [0, 4] ผลต่างระหว่างค่าสูงสุดสัมบูรณ์กับค่าต่ำสุดสัมบูรณ์ของ f บนช่วงนี้เท่ากับเท่าใด",
+   "ans": 4,
+   "tol": 0,
+   "unit": "",
+   "exp": "f'(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3) → จุดวิกฤต x = 1, 3\nf(0) = 2, f(1) = 6, f(3) = 2, f(4) = 6\nค่าสูงสุด 6, ค่าต่ำสุด 2 → ผลต่าง = 4",
+   "wrong": [
+    [
+     6,
+     "ตอบค่าสูงสุดอย่างเดียว ลืมลบค่าต่ำสุด"
+    ],
+    [
+     2,
+     "ตอบค่าต่ำสุดอย่างเดียว หรือใช้ f(3) − f(0) ซึ่งเท่ากับ 0 แล้วบวกผิด"
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": "dn-20261206-01",
+   "title": "ผสมสารละลายด้วยวิธีชั่งน้ำหนัก (alligation)",
+   "topic": "เชิงตัวเลข",
+   "body": "เมื่อผสมของสองชนิดที่มีความเข้มข้น a% และ b% ให้ได้ c% (c อยู่ระหว่าง a กับ b) อัตราส่วนมวลที่ใช้จะ \"กลับด้าน\" กับระยะห่าง คือ มวลของ a : มวลของ b = (b − c) : (c − a) เช่น 20% กับ 35% ผสมให้ได้ 26% → ระยะ 9 กับ 6 → ใช้ 20% : 35% = 9 : 6 = 3 : 2 กับดักที่พบบ่อยคือจับระยะไม่กลับด้าน ให้ตรวจง่าย ๆ ว่าความเข้มข้นผลลัพธ์ต้องอยู่ \"ใกล้\" ตัวที่ใช้มากกว่าเสมอ"
+  },
+  {
+   "id": "dn-20261206-02",
+   "title": "ระบบเฟือง: รอบ × ฟันคงที่ และนับการกลับทิศ",
+   "topic": "เชิงกลและฟิสิกส์",
+   "body": "เฟืองที่ขบกันมีความเร็วที่ผิวสัมผัสเท่ากัน จึงได้ รอบ₁ × ฟัน₁ = รอบ₂ × ฟัน₂ (เฟืองเล็กหมุนเร็ว) เฟืองที่ยึดแกนเดียวกันหมุนรอบเท่ากันและทิศเดียวกัน ส่วนการขบกันแต่ละคู่ทำให้กลับทิศหนึ่งครั้ง ดังนั้นถ้ามีการขบเป็นจำนวนคู่ เฟืองตัวสุดท้ายหมุนทิศเดียวกับตัวแรก ถ้าเป็นจำนวนคี่จะหมุนสวนทาง อัตราทดรวมของชุดเฟืองหลายขั้นคือผลคูณของอัตราทดแต่ละคู่"
+  },
+  {
+   "id": "dn-20261206-03",
+   "title": "Would you mind...? ตอบอนุญาตด้วย \"No\"",
+   "topic": "บทสนทนาสั้น",
+   "body": "คำถาม \"Would you mind if I...?\" หรือ \"Do you mind...?\" แปลตรง ๆ ว่า \"คุณรังเกียจไหม\" ถ้าจะอนุญาตต้องตอบเชิงปฏิเสธ เช่น Not at all. / No, go ahead. / Of course not. ส่วนถ้าตอบ Yes หรือ I'm afraid I do แปลว่ารังเกียจ ไม่อนุญาต ข้อสอบชอบใส่ตัวลวงที่ขึ้นต้นด้วย Yes แล้วตามด้วยคำอนุญาต ซึ่งขัดแย้งกันเอง ให้ดูความสอดคล้องทั้งประโยค ไม่ใช่แค่คำแรก"
+  },
+  {
+   "id": "dn-20261206-04",
+   "title": "ความน่าจะเป็นแบบมีเงื่อนไข: วาดต้นไม้แล้วหารกิ่ง",
+   "topic": "คณิต: แคลคูลัสและความน่าจะเป็น",
+   "body": "โจทย์ที่ \"รู้ผลแล้วถามย้อนหาสาเหตุ\" เช่น หยิบได้ลูกแดงแล้วถามว่ามาจากกล่องไหน ให้วาดแผนภาพต้นไม้ คูณความน่าจะเป็นตามกิ่งเพื่อหา P(สาเหตุ ∩ ผล) ของทุกกิ่งที่ให้ผลนั้น แล้วใช้ P(สาเหตุ | ผล) = กิ่งที่สนใจ ÷ ผลรวมทุกกิ่งที่ได้ผลนั้น กับดักคือสลับ P(แดง | A) กับ P(A | แดง) ซึ่งโดยทั่วไปไม่เท่ากัน"
+  }
+ ]
+}
