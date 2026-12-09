@@ -1,10 +1,10 @@
 {
  "v": 1,
- "updated": "2026-12-07T09:21:55.036Z",
- "latest": "2026-12-07",
- "days": 71,
- "questions": 1787,
- "notes": 89,
+ "updated": "2026-12-09T09:14:29.514Z",
+ "latest": "2026-12-09",
+ "days": 74,
+ "questions": 1859,
+ "notes": 93,
  "bundles": [
   "bundle-2026-11.json",
   "bundle-2026-12.json"
